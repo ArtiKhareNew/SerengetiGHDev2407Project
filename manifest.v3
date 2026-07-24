@@ -9,18 +9,20 @@
   <null name="startup_services"/>
   <null name="shutdown_services"/>
   <null name="replication_services"/>
-  <null name="requires"/>
+  <record name="requires" javaclass="com.wm.util.Values">
+    <value name="AddPublicService">8.0</value>
+  </record>
   <null name="lazy_load_node_types"/>
   <null name="listACL"/>
   <value name="webappLoad">yes</value>
   <value name="reloadWithDependentPackage">yes</value>
-  <value name="build">2</value>
+  <value name="build">3</value>
   <null name="description"/>
   <value name="created_date">24-07-2026 07:29:37 GMT</value>
   <null name="extendedProperties"/>
   <value name="target_server_version">12.1.0.0</value>
   <value name="isProjectPackage">true</value>
-  <value name="lastUpdated">2026-07-24T07:29:41.368525973Z</value>
+  <value name="lastUpdated">2026-07-24T07:31:16.508974536Z</value>
   <value name="wmProjectId">flbcb18c57541d492ba802fbdbd89976fd</value>
   <value name="creator">Arti Khare</value>
 </Values>
