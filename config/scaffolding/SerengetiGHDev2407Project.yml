@@ -32,6 +32,22 @@ services:
   packages:
   - name: WmPublic
     version: 12.1.0.0.878
+- serviceName: project.serengetighdev2407.integrations:domNodeToXMLData_Test
+  packages:
+  - name: SerengetiGHDev2407Project
+    version: "1.0"
+  - name: AddPublicService
+    version: "8.0"
+  - name: XMLServices12_0_4
+    version: "2.0"
+- serviceName: pub.xml:xmlStringToXMLNode
+  packages:
+  - name: WmPublic
+    version: 12.1.0.0.878
+- serviceName: pub.xmldata:domNodeToXMLData
+  packages:
+  - name: WmPublic
+    version: 12.1.0.0.878
 - serviceName: project.serengetighdev2407.integrations:gitlabfs
   packages:
   - name: SerengetiGHDev2407Project
@@ -60,10 +76,6 @@ services:
   packages:
   - name: XMLServices12_0_4
     version: "2.0"
-- serviceName: pub.xml:xmlStringToXMLNode
-  packages:
-  - name: WmPublic
-    version: 12.1.0.0.878
 - serviceName: pub.xml:getXMLNodeType
   packages:
   - name: WmPublic
