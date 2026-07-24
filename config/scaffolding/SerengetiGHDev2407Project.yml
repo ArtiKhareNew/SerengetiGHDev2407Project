@@ -8,12 +8,91 @@ packages:
   gitUsername: ArtiKhareNew
   gitBranch: main
 - name: AddPublicService
+  version: "8.0"
   gitServerName: srcCtrl_gitlab_Arti
   gitUrl: https://gitlab.com/ArtiKhareGitlab
   gitUsername: ArtiKhareGitlab
   gitBranch: master
 - name: XMLServices12_0_4
+  version: "2.0"
   gitServerName: srcGithubCtrl_Arti
   gitUrl: https://github.com/ArtiKhareNew
   gitUsername: ArtiKhareNew
   gitBranch: main
+services:
+- serviceName: project.serengetighdev2407.integrations:documenttoJSON
+  packages:
+  - name: SerengetiGHDev2407Project
+    version: "1.0"
+  - name: AddPublicService
+    version: "8.0"
+  - name: XMLServices12_0_4
+    version: "2.0"
+- serviceName: pub.json:documentToJSON
+  packages:
+  - name: WmPublic
+    version: 12.1.0.0.878
+- serviceName: project.serengetighdev2407.integrations:gitlabfs
+  packages:
+  - name: SerengetiGHDev2407Project
+    version: "1.0"
+  - name: AddPublicService
+    version: "8.0"
+  - name: XMLServices12_0_4
+    version: "2.0"
+- serviceName: AddPublicService:addpublicService
+  packages:
+  - name: AddPublicService
+    version: "8.0"
+- serviceName: pub.math:addInts
+  packages:
+  - name: WmPublic
+    version: 12.1.0.0.878
+- serviceName: project.serengetighdev2407.integrations:xml
+  packages:
+  - name: SerengetiGHDev2407Project
+    version: "1.0"
+  - name: AddPublicService
+    version: "8.0"
+  - name: XMLServices12_0_4
+    version: "2.0"
+- serviceName: xmlServices12_0_4:xmlFlexCascade
+  packages:
+  - name: XMLServices12_0_4
+    version: "2.0"
+- serviceName: pub.xml:xmlStringToXMLNode
+  packages:
+  - name: WmPublic
+    version: 12.1.0.0.878
+- serviceName: pub.xml:getXMLNodeType
+  packages:
+  - name: WmPublic
+    version: 12.1.0.0.878
+- serviceName: pub.xml:getXMLNodeIterator
+  packages:
+  - name: WmPublic
+    version: 12.1.0.0.878
+- serviceName: pub.xml:getNextXMLNode
+  packages:
+  - name: WmPublic
+    version: 12.1.0.0.878
+- serviceName: pub.xml:freeXMLNode
+  packages:
+  - name: WmPublic
+    version: 12.1.0.0.878
+- serviceName: pub.xml:xmlStringToEnhancedXMLNode
+  packages:
+  - name: WmPublic
+    version: 12.1.0.0.878
+- serviceName: pub.xml:queryXMLNode
+  packages:
+  - name: WmPublic
+    version: 12.1.0.0.878
+- serviceName: pub.xml:xmlNodeToDocument
+  packages:
+  - name: WmPublic
+    version: 12.1.0.0.878
+- serviceName: pub.xml:documentToXMLString
+  packages:
+  - name: WmPublic
+    version: 12.1.0.0.878
